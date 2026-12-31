@@ -1,12 +1,25 @@
-# 💫 About Me:
-I am a ESB developer with a keen interest in various programming languages and frameworks. Currently based in Belgium, I thrive on solving complex problems and enhancing my skills in the tech industry.
+![Captain ESB, a pixel art superhero linking REST and Events to SOAP and Database](assets/captain-esb.svg)
 
+# Hi, I'm Nathan 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nathan-lemoine-dev) 
+**ESB / integration developer** based in Belgium, working in the insurance sector.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=AdDiscendi&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AdDiscendi&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+I design, build and maintain the flows that let business-critical applications talk to each other, working with business teams, technical teams and external partners.
+
+## 🔧 What I work with
+
+| Area | Technologies and practices |
+|---|---|
+| **Integration** | Software AG webMethods, ESB flows, REST and SOAP services |
+| **Backend** | Java, SQL, API design |
+| **Delivery** | Functional analysis, SIT / UAT testing, incident management |
+| **Also used** | React, Next.js |
+
+## 🌱 What I'm learning
+
+- **Software design and architecture**, following the [roadmap.sh path](https://roadmap.sh/software-design-architecture)
+- **Elixir**, through [Exercism exercises](https://github.com/AdDiscendi/Exercism)
+
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nathan-lemoine-dev)
