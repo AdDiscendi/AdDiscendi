@@ -1,3 +1,5 @@
+![Captain ESB, a pixel art superhero linking REST and Events to SOAP and Database](assets/captain-esb.svg)
+
 # Hi, I'm Nathan 👋
 
 **ESB / integration developer** based in Belgium, working in the insurance sector.
